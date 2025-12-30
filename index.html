@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="fontawesome/fontawesome/css/all.min.css">
 </head>
 <body class="overflow-x-hidden">
     <!-- navar -->
@@ -21,7 +22,7 @@
                     <a href="" class="text-[18px] hover:text-orange-700">Careers</a>
                     <a href="" class="text-[18px] hover:text-orange-700">Community</a>
                 </div>
-                <button class="btn hidden sm:flex bg-orange-600 rounded-[25px] w-[10%] h-[50px] text-[20px] text-white mt-1  ml-[20%] hover:bg-blue-900">Get Started</button>
+                <button class="btn transition-all duration-[2s] hidden sm:flex bg-orange-600 rounded-[25px] w-[10%] h-[50px] p-2 justify-center text-[20px] text-white mt-1  ml-[20%] hover:bg-blue-900">Get Started</button>
                 <button onclick="toggle()" class="sm:hidden">
                     <svg xmlns="http://www.w3.org/2000/svg"
                      width="30" height="24"
@@ -38,12 +39,12 @@
             </div>
             <!-- MOBILE -->
             <div class="hidden bg-gray-200 sm:hidden" id="mydiv">
-                <a href="" class="text-[18px] hover:text-orange-700">Pricing</a>
-                <a href="" class="text-[18px] hover:text-orange-700 ml-4">Product</a>
-                <a href="" class="text-[18px] hover:text-orange-700 ml-4">About Us</a>
-                <a href="" class="text-[18px] hover:text-orange-700 ml-4">Careers</a>
-                <a href="" class="text-[18px] hover:text-orange-700 ml-4">Community</a>
-                <button class="btn ml-2 bg-orange-600 rounded-[25px] w-[20%] h-[50px] text-[20px] text-white hover:bg-blue-900">Get Started</button>
+                <a href="" class="text-[18px] block hover:text-orange-700 text-center mt-1">Pricing</a>
+                <a href="" class="text-[18px] block hover:text-orange-700 text-center mt-2 sm:ml-4">Product</a>
+                <a href="" class="text-[18px] block hover:text-orange-700 text-center mt-2 sm:ml-4">About Us</a>
+                <a href="" class="text-[18px] block hover:text-orange-700 text-center mt-2 sm:ml-4">Careers</a>
+                <a href="" class="text-[18px] block hover:text-orange-700 text-center mt-2 sm:ml-4">Community</a>
+                <button class="btn ml-[40%] mt-2 sm:ml-2 bg-orange-600 rounded-[25px] w-[20%] h-[50px] text-[20px] text-white hover:bg-blue-900">Get Started</button>
             </div>
         </div>
     </nav>
@@ -73,8 +74,138 @@
     </div>
     <!-- page 2 -->
     <div class="grid grid-cols-1 sm:grid-cols-2">
-        <div class="bg-blue-900">
-            <p></p>
+        <div class="bg-white-900">
+            <p class="text-5xl text-center mt-[15%]">What's different about
+                <br>
+                Manage?
+            </p>
+            <p class="ml-[12%] mt-[10%] text-[20px]">Manage provides all the functionality your team
+                <br>
+                needs,without the complexity. Our software is tailor-
+                <br>
+                made for modern digital product teams.
+            </p>
+        </div>
+        <div class="bg-white-600 flex flex-col">
+            <div class="bg-gray-100 mt-[17%] float-left">
+                <span class="text-2xl bg-orange-600 h-10 w-16 float-left text-center text-white rounded-[25px]">01</span>
+                <p class="text-2xl ml-4 float-left">Track company-wide progress</p>
+                <br>
+                <p class="ml-4 float-left mt-5">See how your day-to-day tasks fit into the wider
+                    <br>
+                     vision.Go from tracking progress at the misleston level 
+                    <br>
+                     all the way done to the smallest of details.Never lose
+                    <br>
+                    sight of the bigger picture again.
+                </p>
+            </div>
+            <div class="bg-gray-100 mt-5 float-left">
+                <span class="text-2xl bg-orange-600 h-10 w-16 float-left text-center text-white rounded-[25px]">02</span>
+                <p class="text-2xl ml-4 float-left">Advanced built-in reports</p>
+                <br>
+                <p class="ml-4 float-left mt-5">See how your day-to-day tasks fit into the wider
+                    <br>
+                     vision.Go from tracking progress at the misleston level 
+                    <br>
+                     all the way done to the smallest of details.Never lose
+                    <br>
+                    sight of the bigger picture again.
+                </p>
+            </div>
+            <div class="bg-gray-100 mt-5 float-left">
+                <span class="text-2xl bg-orange-600 h-10 w-16 float-left text-center text-white rounded-[25px]">03</span>
+                <p class="text-2xl ml-4 float-left">Everything you need in one place</p>
+                <br>
+                <p class="ml-4 float-left mt-5">See how your day-to-day tasks fit into the wider
+                    <br>
+                     vision.Go from tracking progress at the misleston level 
+                    <br>
+                     all the way done to the smallest of details.Never lose
+                    <br>
+                    sight of the bigger picture again.
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- page 3 -->
+    <p class="text-center text-4xl mt-[5%]">What's different about Manage?</p>
+    <br>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 space-y-6 sm:space-y-0 sm:space-x-6 mt-20">
+        <div class="bg-gray-100 text-center">
+            <img class="w-20 h-20 block mx-auto -m-8" src="team-1.jpg" alt="">
+            <p class="text-2xl mt-[13%]"><strong>Anisa Li</strong></p>
+            <p class="mt-5">"Manage has supercharged our team's 
+                <br>
+                 workflos.The ability to maintain visibility on larger
+                <br>
+                 milestones at all times keeps everyone
+                <br>
+                motivated."
+            </p>
+        </div>
+        <div class="bg-gray-100 text-center mt-">
+            <img class="w-20 h-20 block mx-auto -m-8" src="team-2.jpg" alt="">
+            <p class="text-2xl mt-[13%]"><strong>Ali Bravo</strong></p>
+            <p class="mt-5">"Manage has supercharged our team's 
+                <br>
+                 workflos.The ability to maintain visibility on larger
+                <br>
+                 milestones at all times keeps everyone
+                <br>
+                motivated."
+            </p>
+        </div>
+        <div class="bg-gray-100 text-center mt-">
+            <img class="w-20 h-20 block mx-auto -m-8" src="team-3.jpg" alt="">
+            <p class="text-2xl mt-[13%]"><strong>Richrd Watts</strong></p>
+            <p class="mt-5">"Manage has supercharged our team's 
+                <br>
+                 workflos.The ability to maintain visibility on larger
+                <br>
+                 milestones at all times keeps everyone
+                <br>
+                motivated."
+            </p>
+        </div>
+    </div>
+    <button class="btn transition-all duration-[2s] bg-orange-600 rounded-[25px] w-[20%] sm:w-[10%] h-[50px] text-[20px] text-white mt-10 sm:ml-[47%] ml-[40%] hover:bg-blue-900">Get Started</button>
+    <!-- page 4 -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 mt-10">
+        <div class="bg-orange-600 h-20">
+            <p class="text-white text-2xl sm:text-3xl mt-5 text-center sm:ml-[25%]">simplify how your team Works today</p>
+        </div>
+        <div class="bg-orange-600">
+            <button class="btn transition-all duration-[2s] bg-white rounded-[25px] mt-4 sm:ml-[50%] ml-[43%] w-[20%] h-[50px] text-[20px] text-orange hover:bg-blue-900">Get Started</button>
+        </div>
+    </div>
+    <!-- page 5 -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-4">
+        <div class="bg-black h-[200px]">
+            <img class="w-13 h-10 mx-auto mt-10" src="IMG_20251224_201504_065.jpg" alt="">
+            <a href=""><i class="fab fa-facebook text-white ml-[33%] mt-5"></i></a>
+            <a href=""><i class="fab fa-youtube-square text-white ml-2"></i></a>
+            <a href=""><i class="fab fa-twitter text-white ml-2"></i></a>
+            <a href=""><i class="fab fa-pinterest text-white ml-2"></i></a>
+            <a href=""><i class="fab fa-instagram text-white ml-2"></i></a>
+        </div>
+        <div class="bg-black">
+            <p class="text-white sm:ml-5 text-center mt-10">Home</p>
+            <p class="text-white sm:ml-5 text-center mt-2">Pricing</p>
+            <p class="text-white sm:ml-5 text-center mt-2">products</p>
+            <p class="text-white sm:ml-5 text-center mt-2">About</p>
+        </div>
+        <div class="bg-black">
+            <p class="text-white text-center sm:text-left mt-10">Careers</p>
+            <p class="text-white text-center sm:text-left mt-2">Community</p>
+            <p class="text-white text-center sm:text-left mt-2">Privacy Policy</p>
+        </div>
+        <div class="bg-black">
+            <form action="#">
+                <input id="ema10" class="rounded-[25px] p-3 mt-10 float-left" type="email" placeholder="Update in your inbox">
+            </form>        
+            <button class="rounded-[25px] bg-orange-600 w-[20%] h-[40px] text-white text-2xl float-left mt-11 ml-2">Go</button>
+            <p class="text-white float-left">Copyright &copy;2022, All Rights Reserved</p>
         </div>
     </div>
 
